@@ -1,0 +1,177 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    height: 100vh;
+    display: flex;
+}
+
+.image-carossel {
+    width: 65%;
+    background-color: #e7e7e7;
+    transition: background-color 1s ease;
+}
+
+.buy-content {
+    width: 40%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.container-buy {
+
+    h1 {
+        font-size: 50px;
+        font-family: "Oswald", sans-serif;
+        text-transform: uppercase;
+    }
+
+    h2 {
+        font-size: 30px;
+        font-family: "Oswald", sans-serif;
+    }
+
+    p {
+        margin-top: 20px;
+        font-size: 18px;
+        font-weight: 500;
+        font-family: "Roboto", sans-serif;
+        color: #838181;
+    }
+}
+
+
+.info-options {
+    margin-top: 30px;
+
+    .text {
+        font-family: "Oswald", sans-serif;
+        font-size: 22px;
+        text-transform: uppercase;
+        margin-top: 10px;
+    }
+
+    .btn-size {
+
+        button {
+            margin-top: 10px;
+            width: 35px;
+            height: 35px;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #000;
+            color: #fff;
+        }
+    }
+
+    .info-colors {
+        margin-top: 40px;
+
+        .colors {
+            margin-top: 10px;
+            width: 35px;
+            height: 35px;
+            border: none;
+            cursor: pointer;
+        }
+
+        .colors:nth-child(1) {
+            background-color: #dcff8f;
+        }
+
+        .colors:nth-child(2) {
+            background-color: #99c3d4;
+        }
+
+        .colors:nth-child(3) {
+            background-color: #dfc8f5;
+        }
+    }
+}
+
+.center {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100vh;
+    margin-left: 30px;
+}
+
+.add {
+    margin-top: auto; /* empurra o botão pro fim */
+    display: flex;
+    justify-content: center; /* centraliza o botão na horizontal */
+    background-color: #838181;
+    max-width: 100%;
+
+    .buy-cart {
+        width: 100%;
+        height: 50px;
+        background-color: #000;
+        color: #fff;
+        border: none;
+        font-size: 18px;
+        cursor: pointer;
+    }
+}
+
+.image-carossel {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.number {
+    position: absolute;
+    font-family: "Oswald", sans-serif;
+    top: 20%;
+    left: 15%;
+    font-size: 350px;
+    color: #dfc8f5;
+    z-index: 1;
+}
+
+.carrosel-container {
+    position: absolute;
+    z-index: 2;
+}
+
+.img-tenis {
+    width: 750px;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.tenis {
+   position: absolute;
+    top: 80%;
+    left: 35%;
+
+    img {
+        width: 150px;
+    }
+}
+
+
+.img-tenis {
+    transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out;
+}
+
+
+.tenis img {
+    transition: transform 0.5s ease-in-out, width 0.5s ease-in-out;
+    cursor: pointer; 
+}
+
+.img-tenis {
+    width: 750px;
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
